@@ -631,7 +631,7 @@ metafile = true
 
 [[files]]
 file = "mods/mcpfabric.pw.toml"
-hash = "c8d77c677e3bab5f9fc748a0eec18e066a499f782237c4c06c2c52f07b9569ae"
+hash = "faf093fb9d6ff5541622e1ffb200e0efff7172ea7f0ebfb6579890d5c620f108"
 metafile = true
 
 [[files]]
