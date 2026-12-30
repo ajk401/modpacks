@@ -1,0 +1,22 @@
+{
+  "walda2026": {
+    "instance": "walda2026",
+    "name": "walda2026",
+    "author": "ajk401",
+    "version": "1.0.0",
+    "custom_jars": ["cc_aeroworks_compat-0.2.0.jar", "simulatedcoasters-0.1.5-centerfix.jar"],
+    "client_only": ["bocchud", "mafglib"],
+    "optional": {"mcpfabric": "Lets an AI assistant control the game. Most players should leave this off."},
+    "configs": ["*-common.toml"]
+  },
+  "gotta-go-fast": {
+    "instance": "gotta go fast",
+    "name": "gotta go fast",
+    "author": "ajk401",
+    "version": "1.0.0",
+    "custom_jars": [],
+    "client_only": [],
+    "optional": {},
+    "configs": []
+  }
+}

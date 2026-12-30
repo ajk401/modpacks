@@ -1,0 +1,12 @@
+name = "Handicap - Random disabilities"
+filename = "handicap-fabric-1.10.0-mc26.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "580b542c5c8d014603ceef6ad5d47692ce2bfaec"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10648812
+project-id = 1758595

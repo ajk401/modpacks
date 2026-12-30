@@ -1,0 +1,12 @@
+name = "Chiseled Bookshelf 3D"
+filename = "chiseled_bookshelf_3d.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/QFJeO6Xr/versions/MOg8Nxvg/chiseled_bookshelf_3d.zip"
+hash-format = "sha512"
+hash = "9a15dcc3ced8c444fd66e03cd03ebd368e256df33019b8605f483732230d5041ad724629fb4f9cac742a936114ce7b58624af9a00214dab13725fa62b75f64cd"
+
+[update.modrinth]
+mod-id = "QFJeO6Xr"
+version = "MOg8Nxvg"

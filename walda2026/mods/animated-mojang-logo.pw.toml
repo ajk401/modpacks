@@ -1,0 +1,12 @@
+name = "Animated Mojang Logo"
+filename = "animatedmojanglogo-2.7.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/dWUOweyL/versions/vp1YP1R6/animatedmojanglogo-2.7.jar"
+hash-format = "sha512"
+hash = "58804f3f5c823b95a7f717f1afaef2b3b4fe560efc4df8ada7ea76de58f1b66fe2eb12e5d5d33cfcab0c9a824f12472717364816637650e572ae06eb0a5aead8"
+
+[update.modrinth]
+mod-id = "dWUOweyL"
+version = "vp1YP1R6"

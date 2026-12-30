@@ -1,0 +1,151 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "ab7af5075973565e0ef82f6ba3e2aef2ff48c577d2124ba00f4fc137f0791942"
+metafile = true
+
+[[files]]
+file = "mods/better-stats.pw.toml"
+hash = "7318ac46536c7fda63047e600a7df3fb3d9c342d8ceaf7e8c3f207d02139f84d"
+metafile = true
+
+[[files]]
+file = "mods/c2me-fabric.pw.toml"
+hash = "7560d67630f69dcca1a53810706fe504562ed78978540f3833ce7a466e0b82ba"
+metafile = true
+
+[[files]]
+file = "mods/chat-heads.pw.toml"
+hash = "d7ca0a900795c31f47098db496870c8eee0dd7ed3b48c25850cb10bcfec9aa8e"
+metafile = true
+
+[[files]]
+file = "mods/chunky.pw.toml"
+hash = "85bc27fbd11862357b66e8bbf8a24f824c773ec8b47728512f3c3fc6c2e22ae5"
+metafile = true
+
+[[files]]
+file = "mods/clientsort.pw.toml"
+hash = "40ba9732f697d2e89157a0de0f932e6cce897d9b6df76b4c33d99b655d0d631e"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "33963042f61aa70be9d77b05786ff5ee065b064de622a555a3f8d195c3df9483"
+metafile = true
+
+[[files]]
+file = "mods/continuity.pw.toml"
+hash = "fe29ab4ddda83cb002a8dbc40ae5e272763664114d5d9525daa2e308f2289540"
+metafile = true
+
+[[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "3ab6d519ede697b8e170c42417fb8a5896a11cada8758ec2aeb91f3fa5d2df85"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "c563ef61a7495f4ebd912e292d2aff7eb02bb439c94a3a31a475987bf1c24b97"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "056e42c87e9be07c50df062752b0aa9c286d1ceead07849366a337dac1a1a234"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "a99926ad76336d0c68e5e9dd44b43ec16d14df00941cfb30e1658e07ff46cf58"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "3f3720d8e319e24fdc572e4b40c48c9bd9dd0124f930befb493a611719adf32b"
+metafile = true
+
+[[files]]
+file = "mods/flashback.pw.toml"
+hash = "572a33b5036715cddd701aa5641a61f62c8e7788c039e901f7d8332c7e0abe40"
+metafile = true
+
+[[files]]
+file = "mods/handicap.pw.toml"
+hash = "820715bc4b658fd28825090e60ce7656010c1dd6faf2e8bdad9c3b50102b0bdc"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "07ffcae51823f2b0989e923b8b1bbfcf92d6957cb9be8e19a0012fb7905d313b"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "4ff7d018ea8d0800425e7cbcd3460f1136b2a2a393b58f75c575ae4b217c6f3f"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "a949621fbb80f7f6dde85e68fa0a70d5f008fac0091c4f42b4946e8e7f7729ee"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "237cbebcf763bb5584fafe28ef4d433eb91fb433e36e6e60adbf0982df31fc9d"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "95d7c53decb4c16244f9e4acdbf6d74685783ae037820f10f744462ac15c8a73"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "663e8aa9f3ba8f5df7d8b6495895ccd8faa58c1489760846262a6cded5fe739b"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "6021edcbfea865ceff4609dbbd8037c84322a4b3466fc572d4ce943dc5a68913"
+metafile = true
+
+[[files]]
+file = "mods/presence-footsteps.pw.toml"
+hash = "726522cf2367343b1050e1d53406d41f815118bd5c15c08848d72902b40493cb"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "7d5e735cae0fee60f8949b495082eea6e405bb19444efe4ac20fa34808cd557b"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "a71cb11944d44e40e5b3f24191f794443f1361181d75a335805928df5b818ded"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "481616d20ce6896d3c20b6452ce51a48de4a1a17b4a06ecee6cc60759f5f6fa4"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "c52c4b940030491188d1fdf959ed9e49ceddcc7351b921341621e787d2b8431e"
+metafile = true
+
+[[files]]
+file = "mods/tcdcommons.pw.toml"
+hash = "e92596933eca40a1b42d91cfe44b9a7bc4d15ee9f2b15e506b8dd0698e614612"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "8d7f8cdaf84d6b97fe4cc6c224b5b4f8d058049725535ccc201fdad9478b06c6"
+metafile = true
+
+[[files]]
+file = "mods/zoomify.pw.toml"
+hash = "60f5f68b37e84d22a9aadd8cc64ab96c9a4943131558a45a92579fb59ccc051c"
+metafile = true

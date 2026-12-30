@@ -1,0 +1,12 @@
+name = "Flashback"
+filename = "Flashback-0.50.1-for-MC26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/4das1Fjq/versions/s8it21iN/Flashback-0.50.1-for-MC26.4.jar"
+hash-format = "sha512"
+hash = "7bd288eb81f39dd2cbcb67e80ac9f0eee0d0b70537881d4c3817b004bd80b21a34deb853a5c72302619dab2de080463da73646842fad161c32460d0cbe47498c"
+
+[update.modrinth]
+mod-id = "4das1Fjq"
+version = "s8it21iN"
