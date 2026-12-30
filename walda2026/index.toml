@@ -630,11 +630,6 @@ hash = "04904c26b253ee0358e76c831af6db098b970862aa70f04e9e1cedaaf2776ab4"
 metafile = true
 
 [[files]]
-file = "mods/mcpfabric.pw.toml"
-hash = "faf093fb9d6ff5541622e1ffb200e0efff7172ea7f0ebfb6579890d5c620f108"
-metafile = true
-
-[[files]]
 file = "mods/mod-menu-(neoforge-edition).pw.toml"
 hash = "11588d30edf5e84668490f304ec620bbcde09c06b6b0547276d724fb2ba018bd"
 metafile = true

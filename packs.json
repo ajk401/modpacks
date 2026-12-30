@@ -5,8 +5,9 @@
     "author": "ajk401",
     "version": "1.0.0",
     "custom_jars": ["cc_aeroworks_compat-0.2.0.jar", "simulatedcoasters-0.1.5-centerfix.jar"],
-    "client_only": ["bocchud", "mafglib", "mcpfabric"],
-    "optional": {"mcpfabric": "Lets an AI assistant control the game. Most players should leave this off."},
+    "client_only": ["bocchud", "mafglib"],
+    "exclude": ["mcpfabric"],
+    "optional": {},
     "configs": ["*-common.toml"]
   },
   "gotta-go-fast": {

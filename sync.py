@@ -90,14 +90,17 @@ def export(slug, cfg):
     print(f"{slug}  <-  {inst.name}")
 
     # Collect metadata for everything Prism installed from Modrinth/CurseForge.
-    entries = []
+    entries, excluded = [], set()
     for folder in ("mods", "resourcepacks", "shaderpacks"):
         index = mc / folder / ".index"
         for f in sorted((index if index.is_dir() else mc / folder).glob("*.pw.toml")):
             m = tomllib.loads(f.read_text(encoding="utf-8-sig"))
+            if f.name.removesuffix(".pw.toml") in cfg.get("exclude", []):
+                excluded.add(m["filename"])
+                continue
             if (mc / folder / m["filename"]).exists():  # skips removed and .disabled files
                 entries.append({"folder": folder, "file": f.name, "meta": m})
-    known = {e["meta"]["filename"] for e in entries if e["folder"] == "mods"}
+    known = {e["meta"]["filename"] for e in entries if e["folder"] == "mods"} | excluded
     loose = [j for j in sorted((mc / "mods").glob("*.jar")) if j.name not in known]
     allowed = set(cfg.get("custom_jars", []))
     for j in loose:

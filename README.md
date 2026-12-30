@@ -27,6 +27,8 @@ It skips client-only mods. The mod loader itself is not installed or updated by 
 
 Jars that are not from Modrinth or CurseForge are published only if they are listed under `custom_jars`. Give each new build a new filename.
 
+Mods listed under `exclude` stay in the Prism instance but are left out of the pack.
+
 Configs matching `configs` are copied to new installs and never overwrite a file that already exists.
 
 After changing the Minecraft or mod loader version, rebuild the zips with
